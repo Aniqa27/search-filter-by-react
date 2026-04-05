@@ -1,0 +1,114 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background */
+body {
+  background: url('https://media.istockphoto.com/id/1678710261/vector/technology-abstract-futuristic-background-for-internet-business-big-data-concept.jpg?s=612x612&w=0&k=20&c=mFiIMMqNDy6qHyETQ3UMtLwCUvekiWjsRM-tisq5LRY=');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding-top: 60px; /* space for heading */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.content {
+  background: #ffffff;
+  padding: 35px;
+  width: 340px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+
+  /* Animation */
+  animation: fadeIn 0.8s ease;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+  font-size: 26px;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 20px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Input focus animation */
+input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Items */
+li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+
+  /* Slide animation */
+  animation: slideUp 0.4s ease;
+}
+
+/* Slide animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover effect */
+li:hover {
+  background: #6366f1;
+  color: white;
+  transform: translateX(5px);
+  cursor: pointer;
+}
+
+/* Empty message */
+p {
+  color: #64748b;
+  font-size: 14px;
+}
